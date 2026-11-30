@@ -20,7 +20,12 @@ export async function GET(req: Request) {
   }
   const res = await fetch(
     `${url}/rest/v1/certiflame_doors?select=${FIELDS}&serial=eq.${encodeURIComponent(serial)}&is_active=eq.true&limit=1`,
-    { headers: { apikey: key, Authorization: `Bearer ${key}` }, cache: "no-store" },
+    {
+      // New-style keys (sb_secret_...) go in the apikey header only;
+      // legacy JWT keys (eyJ...) also need the Authorization header.
+      headers: key.startsWith("sb_") ? { apikey: key } : { apikey: key, Authorization: `Bearer ${key}` },
+      cache: "no-store",
+    },
   );
   if (!res.ok) {
     console.error("verify lookup failed", res.status, await res.text().catch(() => ""));
