@@ -24,8 +24,8 @@ const redThread = [
   { t: "Made", d: "Serial, manufacture date, size, core, frame, seals and hardware." },
   { t: "Supplied", d: "Customer, project and door number on the schedule." },
   { t: "Installed", d: "Who fitted it, when, and to which installation guide." },
-  { t: "Checked", d: "Every 5-minute check and repair, with the date and name." },
-  { t: "Handed over", d: "The whole record passes to each new owner or manager." },
+  { t: "Checked", d: "Every certiCHECK and repair, with the date and name." },
+  { t: "Handed over", d: "The passport passes to each new owner or manager." },
 ];
 
 export default function Home() {
@@ -150,13 +150,15 @@ export default function Home() {
         </Container>
       </section>
 
-      {/* RED THREAD */}
+      {/* certiTRACE */}
       <Container className="py-20">
         <div className="flex flex-wrap gap-14">
           <div className="min-w-0 flex-[1_1_380px]">
-            <Eyebrow>The Red Thread</Eyebrow>
+            <Eyebrow>
+              <span className="text-[15px] tracking-[0.04em] normal-case">certiTRACE</span>
+            </Eyebrow>
             <h2 className="mt-3.5 text-[34px] leading-tight font-extrabold tracking-[-0.02em] md:text-[40px]">
-              Every certiFLAME door comes with a record for life
+              Every certiFLAME door comes with a passport
             </h2>
             <p className="mt-4 text-[17px] leading-relaxed text-ink-2">
               After the Grenfell Tower fire, the UK made a “golden thread” of safety information law for higher-risk
@@ -164,8 +166,8 @@ export default function Home() {
               it is or when it was last checked.
             </p>
             <p className="mt-4 text-[17px] leading-relaxed text-ink-2">
-              The Red Thread is our answer: one unbroken record per door, from the test house to the factory, the site
-              and every check after.
+              certiTRACE is our answer. Like a passport, it proves who a door is, where it came from and everywhere
+              it’s been: one unbroken record from the test house to the factory, the site and every check after.
             </p>
             <div className="mt-6">
               <ButtonLink href="/fire-door-checklist" variant="dark">
@@ -191,7 +193,7 @@ export default function Home() {
         <Container className="flex flex-wrap items-center gap-10 py-20">
           <div className="min-w-0 flex-[1_1_420px]">
             <h2 className="text-[34px] leading-tight font-extrabold tracking-[-0.02em] md:text-[40px]">
-              Verify a certiFLAME door
+              Check a door’s certiTRACE passport
             </h2>
             <p className="mt-3.5 text-[17px] leading-relaxed text-mist">
               Type in the serial number from the door-edge label. You’ll see the rating, the standard, the test it’s covered by

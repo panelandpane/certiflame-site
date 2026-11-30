@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function VerifyPage() {
   return (
     <Container className="max-w-[1000px] pt-18 pb-24">
-      <h1 className="text-[40px] font-extrabold tracking-[-0.03em] md:text-5xl">Verify a certiFLAME door</h1>
+      <h1 className="text-[40px] font-extrabold tracking-[-0.03em] md:text-5xl">Check a door’s certiTRACE passport</h1>
       <p className="mt-3.5 max-w-[680px] text-lg leading-relaxed text-ink-2">
         The serial number is on the label on the hinge edge of the door leaf. Inspectors, insurers and building owners
         can check any door here, free.
