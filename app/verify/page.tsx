@@ -7,7 +7,7 @@ import { Container } from "@/components/ui";
 export const metadata: Metadata = {
   title: "Verify a Fire Door",
   description:
-    "Check a certiFLAME fire door's serial number: see its fire rating, test report, manufacture date and the project it was supplied to.",
+    "Check a certiFLAME fire door's serial number: see its fire rating, the test it's covered by, manufacture date and the project it was supplied to.",
 };
 
 export default function VerifyPage() {

@@ -19,6 +19,15 @@ const problems = [
   },
 ];
 
+const redThread = [
+  { t: "Tested", d: "The test report for this exact door configuration." },
+  { t: "Made", d: "Serial, manufacture date, size, core, frame, seals and hardware." },
+  { t: "Supplied", d: "Customer, project and door number on the schedule." },
+  { t: "Installed", d: "Who fitted it, when, and to which installation guide." },
+  { t: "Checked", d: "Every 5-minute check and repair, with the date and name." },
+  { t: "Handed over", d: "The whole record passes to each new owner or manager." },
+];
+
 export default function Home() {
   return (
     <>
@@ -48,8 +57,8 @@ export default function Home() {
               <DoorLabel />
             </div>
             <p className="mt-4 text-[15px] leading-normal text-ink-2">
-              Enter the serial number on our website to see the rating, the test report and the project the door was
-              supplied to.
+              Enter the serial number on our website to see the rating, the test it’s covered by and the project the
+              door was supplied to.
             </p>
           </div>
         </Container>
@@ -123,7 +132,7 @@ export default function Home() {
             </p>
             <div className="mt-6">
               <ButtonLink href="/fire-door-checklist" variant="dark">
-                Get the full guide (PDF)
+                Get the full checklist (PDF)
               </ButtonLink>
             </div>
           </div>
@@ -141,6 +150,42 @@ export default function Home() {
         </Container>
       </section>
 
+      {/* RED THREAD */}
+      <Container className="py-20">
+        <div className="flex flex-wrap gap-14">
+          <div className="min-w-0 flex-[1_1_380px]">
+            <Eyebrow>The Red Thread</Eyebrow>
+            <h2 className="mt-3.5 text-[34px] leading-tight font-extrabold tracking-[-0.02em] md:text-[40px]">
+              Every certiFLAME door comes with a record for life
+            </h2>
+            <p className="mt-4 text-[17px] leading-relaxed text-ink-2">
+              After the Grenfell Tower fire, the UK made a “golden thread” of safety information law for higher-risk
+              buildings. South Africa has nothing like it yet, so when a fire door is questioned, nobody can prove what
+              it is or when it was last checked.
+            </p>
+            <p className="mt-4 text-[17px] leading-relaxed text-ink-2">
+              The Red Thread is our answer: one unbroken record per door, from the test house to the factory, the site
+              and every check after.
+            </p>
+            <div className="mt-6">
+              <ButtonLink href="/fire-door-checklist" variant="dark">
+                Get the free fire door register
+              </ButtonLink>
+            </div>
+          </div>
+          <ol className="grid min-w-0 flex-[999_1_520px] grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2">
+            {redThread.map((r, i) => (
+              <li key={r.t} className="border-l-[3px] border-flame py-1 pl-4">
+                <div className="font-extrabold">
+                  {i + 1} · {r.t}
+                </div>
+                <div className="mt-1 leading-relaxed text-ink-2">{r.d}</div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </Container>
+
       {/* VERIFY */}
       <section className="bg-char text-ash">
         <Container className="flex flex-wrap items-center gap-10 py-20">
@@ -149,7 +194,7 @@ export default function Home() {
               Verify a certiFLAME door
             </h2>
             <p className="mt-3.5 text-[17px] leading-relaxed text-mist">
-              Type in the serial number from the door-edge label. You’ll see the rating, the standard, the test report
+              Type in the serial number from the door-edge label. You’ll see the rating, the standard, the test it’s covered by
               and where the door was supplied.
             </p>
           </div>
@@ -167,8 +212,8 @@ export default function Home() {
             Send us your door schedule
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink-2">
-            We’ll price each fire door against the right tested specification and send the test evidence with the
-            quote, not after.
+            We’ll price each fire door against the right tested specification and send the certiFLAME data sheet with
+            the quote. The full test report is available to your team under an NDA.
           </p>
           <div className="mt-6 leading-8">
             {site.phone}

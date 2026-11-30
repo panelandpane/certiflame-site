@@ -6,7 +6,7 @@
  */
 
 const FIELDS =
-  "serial,range,rating,door_type,test_report,test_house,report_url,manufactured_on,project,door_ref";
+  "serial,range,rating,door_type,test_report,test_house,manufactured_on,project,door_ref";
 
 export async function GET(req: Request) {
   const serial = (new URL(req.url).searchParams.get("serial") || "").trim().toUpperCase().replace(/\s+/g, "");

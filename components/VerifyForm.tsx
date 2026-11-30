@@ -11,7 +11,6 @@ export type DoorRecord = {
   door_type: string;
   test_report: string;
   test_house: string | null;
-  report_url: string | null;
   manufactured_on: string | null;
   project: string | null;
   door_ref: string | null;
@@ -151,11 +150,12 @@ function Found({ door }: { door: DoorRecord }) {
             <div className="text-[15px] text-mist">Serial {door.serial}</div>
           </div>
         </div>
-        {door.report_url && (
-          <a href={door.report_url} className="font-bold text-ember no-underline hover:underline">
-            Download test report (PDF)
-          </a>
-        )}
+        <Link
+          href={`/contact?topic=test-report&serial=${encodeURIComponent(door.serial)}`}
+          className="font-bold text-ember no-underline hover:underline"
+        >
+          Request the full test report (NDA)
+        </Link>
       </div>
       <div className="grid grid-cols-1 gap-x-10 gap-y-5 p-7 sm:grid-cols-2">
         <Field label="Range" value={door.range} />

@@ -54,20 +54,26 @@ export const ranges: Range[] = [
       "Timber fire doors tested in South Africa and supplied as complete, labelled door-and-frame sets. They’re the deemed-to-satisfy route for SANS 10400-T, so no special approval is needed on a local building plan.",
     metaTitle: "SANS 1253 Tested Fire Doors | Made in South Africa",
     metaDescription:
-      "Timber fire doors tested to SANS 1253, supplied as complete labelled door-and-frame sets with a unique serial and test evidence. Made by Panel & Pane Joinery.",
+      "Timber fire doors tested to SANS 1253, supplied as complete labelled door-and-frame sets with a unique serial and a certiFLAME data sheet. Made by Panel & Pane Joinery.",
     ratingHeader: "SANS 1253 class",
     reportHeader: "Test report",
     rows: [
-      { type: "Single leaf, solid", rating: "[CLASS · MIN]", thickness: "[MM]", maxSize: "[W × H]", report: "[REPORT NO.]" },
-      { type: "Double leaf, solid", rating: "[CLASS · MIN]", thickness: "[MM]", maxSize: "[W × H]", report: "[REPORT NO.]" },
-      { type: "Single leaf, vision panel", rating: "[CLASS · MIN]", thickness: "[MM]", maxSize: "[W × H]", report: "[REPORT NO.]" },
+      // Ignis Testing report 2026-01-29 PANELPANE (SANS 10177-2 / SANS 1253), valid to 29 Jan 2031.
+      // Only add a row when a test report covers that exact configuration.
+      {
+        type: "Single leaf, solid (no vision panel), meranti frame",
+        rating: "Class A: 60 min stability (also meets Class E and F)",
+        thickness: "42 mm",
+        maxSize: "[CONFIRM SIZE RANGE WITH IGNIS]",
+        report: "Ignis Testing, 2026-01-29 PANELPANE (valid to Jan 2031)",
+      },
     ],
     sideTitle: "Finishes",
     sideBody: ["Only finishes covered by the test evidence are offered."],
     sideList: ["[VENEER SPECIES]", "[PAINT-READY / PRIMED]", "[HPL LAMINATE]"],
     docs: [
-      { kind: "PDF", title: "Test reports", note: "One per configuration", href: "#" },
-      { kind: "PDF", title: "Spec sheet", note: "Sizes, hardware, finishes", href: "#" },
+      { kind: "PDF", title: "Data sheet", note: "Rating, sizes, hardware, finishes", href: "#" },
+      { kind: "NDA", title: "Full test report", note: "On request, under a non-disclosure agreement", href: "/contact?topic=test-report" },
       { kind: "PDF", title: "Installation guide", note: "Fixing, gaps, sealing", href: "#" },
       { kind: "DWG", title: "CAD details", note: "Frame and head sections", href: "#" },
     ],
@@ -92,11 +98,11 @@ export const ranges: Range[] = [
     sideTitle: "Using EN doors in South Africa",
     sideBody: [
       "SA building regulations name SANS 1253 as the deemed-to-satisfy standard. An EN-tested door is normally accepted through the project’s fire design, signed off by the fire engineer and approved by the local authority.",
-      "We supply the full EN test and classification evidence up front to make that step simple.",
+      "We give your fire engineer the full EN test and classification reports under a non-disclosure agreement, to make that step simple.",
     ],
     docs: [
-      { kind: "PDF", title: "Classification reports", note: "EN 13501-2, per configuration", href: "#" },
-      { kind: "PDF", title: "Spec sheet", note: "Sizes, hardware, finishes", href: "#" },
+      { kind: "PDF", title: "Data sheet", note: "Classification, sizes, hardware, finishes", href: "#" },
+      { kind: "NDA", title: "Classification report", note: "On request, under a non-disclosure agreement", href: "/contact?topic=test-report" },
       { kind: "PDF", title: "Installation guide", note: "Fixing, gaps, sealing", href: "#" },
       { kind: "DWG", title: "CAD details", note: "Frame and head sections", href: "#" },
     ],

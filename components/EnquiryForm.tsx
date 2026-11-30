@@ -45,7 +45,7 @@ export default function EnquiryForm({
     return (
       <div className="rounded-md bg-white p-8" role="status">
         <div className="text-2xl font-extrabold">Thank you, we’ve got it.</div>
-        <p className="mt-2 text-ink-2">We’ll come back to you shortly with pricing and the matching test evidence.</p>
+        <p className="mt-2 text-ink-2">We’ll come back to you shortly with pricing and the matching certiFLAME data sheet.</p>
       </div>
     );
   }
@@ -58,6 +58,7 @@ export default function EnquiryForm({
           <select name="topic" className={inputClass} defaultValue={defaultTopic}>
             <option>A quote for fire doors</option>
             <option>Technical / compliance question</option>
+            <option>Requesting a test report (under NDA)</option>
             <option>Reporting a door</option>
             <option>Something else</option>
           </select>

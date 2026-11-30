@@ -7,7 +7,7 @@ const included = [
   "Matching tested frame, pre-hung",
   "Hinges, seals and self-closer as listed in the test report",
   "Permanent door-edge label with a unique serial",
-  "Installation instructions and a copy of the test evidence",
+  "certiFLAME data sheet and installation instructions",
 ];
 
 export default function RangePage({ range }: { range: Range }) {
@@ -28,7 +28,7 @@ export default function RangePage({ range }: { range: Range }) {
           <p className="mt-5 max-w-[720px] text-lg leading-relaxed text-mist">{range.intro}</p>
           <div className="mt-8 flex flex-wrap gap-3.5">
             <ButtonLink href="/contact">Request a quote</ButtonLink>
-            <ButtonLink href="#docs" variant="outline-light">Download spec sheet</ButtonLink>
+            <ButtonLink href="#docs" variant="outline-light">Data sheets &amp; test reports</ButtonLink>
           </div>
         </Container>
       </section>

@@ -25,8 +25,8 @@ export default function Footer() {
           </div>
         </div>
         <p className="w-full border-t border-[#2A2D33] pt-6 text-sm">
-          Fire ratings apply only to doors supplied and installed as tested. Test reports are available on
-          request and through door verification. © Panel &amp; Pane Joinery.
+          Fire ratings apply only to doors supplied and installed as tested. Data sheets come with every quote; full
+          test reports are available on request under a non-disclosure agreement. © Panel &amp; Pane Joinery.
         </p>
       </div>
     </footer>
