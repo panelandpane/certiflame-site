@@ -96,7 +96,7 @@ export const ranges: Range[] = [
     listNote:
       "Twelve moulded designs: 2 and 4 panel (arched or straight), 3, 4 and 6 panel, 5PV, Ladder, Flat Board, Flat Textured Board and Ripple. We only sell what’s on this list.",
     rows: [
-      // Kiwa PAR/25001/01 (BS 476-22, FD30), issued Jun 2024, valid to Jun 2029. Applus tests used with Doortec's written permission.
+      // Kiwa PAR/25001/01 (BS 476-22, FD30), issued Jun 2024, valid to Jun 2029..
       {
         type: "Single door: moulded leaf, timber or MDF frame",
         rating: "FD30, either face",
