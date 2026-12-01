@@ -7,7 +7,7 @@ import { Symbol, Wordmark } from "./Logo";
 
 const links = [
   { href: "/fire-doors/sans-1253", label: "SANS-tested doors" },
-  { href: "/fire-doors/en-tested", label: "EN-tested doors" },
+  { href: "/fire-doors/fd30", label: "FD30 / BS doors" },
   { href: "/fire-door-checklist", label: "Compliance guide" },
   { href: "/verify", label: "Verify a door" },
 ];

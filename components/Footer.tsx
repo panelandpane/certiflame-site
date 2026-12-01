@@ -15,7 +15,7 @@ export default function Footer() {
         <div className="flex flex-wrap gap-10 text-sm leading-7">
           <div className="flex flex-col">
             <Link href="/fire-doors/sans-1253" className="text-mist no-underline hover:text-ash">SANS-tested doors</Link>
-            <Link href="/fire-doors/en-tested" className="text-mist no-underline hover:text-ash">EN-tested doors</Link>
+            <Link href="/fire-doors/fd30" className="text-mist no-underline hover:text-ash">FD30 / BS doors</Link>
             <Link href="/fire-door-checklist" className="text-mist no-underline hover:text-ash">Fire door checklist</Link>
           </div>
           <div className="flex flex-col">

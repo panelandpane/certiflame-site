@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Range } from "@/lib/site";
 import { ButtonLink, Container, Eyebrow } from "./ui";
 
-const included = [
+const defaultIncluded = [
   "Fire door leaf, built to the tested specification",
   "Matching tested frame, pre-hung",
   "Hinges, seals and self-closer as listed in the test report",
@@ -11,13 +11,14 @@ const included = [
 ];
 
 export default function RangePage({ range }: { range: Range }) {
-  const other = range.slug === "sans-1253" ? "/fire-doors/en-tested" : "/fire-doors/sans-1253";
   return (
     <>
       <section className="border-t border-[#2A2D33] bg-char text-ash">
         <Container className="pt-16 pb-20">
           <nav aria-label="Breadcrumb" className="text-sm text-[#9A9EA6]">
-            <Link href="/" className="text-[#9A9EA6]">Home</Link> / Fire doors / {range.navLabel}
+            <Link href="/" className="text-[#9A9EA6]">Home</Link> / Fire doors /{" "}
+            {range.slug !== "sans-1253" && (<><Link href="/fire-doors/fd30" className="text-[#9A9EA6]">FD30 / BS</Link> / </>)}
+            {range.navLabel}
           </nav>
           <div className="mt-7">
             <Eyebrow tone="ember">{range.eyebrow}</Eyebrow>
@@ -36,7 +37,7 @@ export default function RangePage({ range }: { range: Range }) {
       <Container className="pt-20 pb-10">
         <h2 className="text-4xl font-extrabold tracking-[-0.02em]">The range</h2>
         <p className="mt-3 text-[17px] text-ink-2">
-          Every configuration below was tested as built. We only sell what’s on this list.
+          {range.listNote ?? "Every configuration below was tested as built. We only sell what’s on this list."}
         </p>
         <div className="mt-7 overflow-x-auto rounded-md bg-white">
           <table className="w-full min-w-[760px] border-collapse text-left">
@@ -66,7 +67,7 @@ export default function RangePage({ range }: { range: Range }) {
         <div className="flex-[1_1_520px] rounded-md bg-white p-9">
           <h2 className="text-[28px] font-extrabold tracking-[-0.02em]">Every set leaves the factory with</h2>
           <ul className="mt-5 flex flex-col gap-3.5 text-[17px]">
-            {included.map((i) => (
+            {(range.included ?? defaultIncluded).map((i) => (
               <li key={i} className="flex gap-3">
                 <span className="font-extrabold text-flame" aria-hidden="true">✓</span>
                 {i}
@@ -84,11 +85,11 @@ export default function RangePage({ range }: { range: Range }) {
               {range.sideList.map((s) => <li key={s}>{s}</li>)}
             </ul>
           )}
-          {range.slug === "en-tested" && (
-            <p className="mt-3.5 text-mist">
-              Need the SANS route instead? <Link href={other} className="text-ember">See our SANS range</Link>.
+          {range.crossLinks?.map((l) => (
+            <p key={l.href} className="mt-3.5">
+              <Link href={l.href} className="text-ember">{l.label} →</Link>
             </p>
-          )}
+          ))}
         </div>
       </Container>
 

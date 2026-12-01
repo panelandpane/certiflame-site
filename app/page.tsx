@@ -105,14 +105,14 @@ export default function Home() {
             </Link>
           </div>
           <div className="flex flex-[1_1_420px] flex-col gap-4 rounded-md border border-line bg-white p-10">
-            <Eyebrow>European certified</Eyebrow>
-            <h3 className="text-[32px] font-extrabold tracking-[-0.02em]">EN tested range</h3>
+            <Eyebrow>For BS / UK specifications</Eyebrow>
+            <h3 className="text-[32px] font-extrabold tracking-[-0.02em]">FD30 range</h3>
             <p className="text-[17px] leading-relaxed text-ink-2">
-              Fire doors tested to European standards (EN 1634-1), for international specifications, multinational
-              clients and projects designed to EN requirements.
+              Two Kiwa-assessed lines for projects specified to BS: FD30 Classic moulded doors (BS 476-22, single and
+              double) and FD30 Shaker &amp; Grooved (tested to BS EN 1634-1).
             </p>
-            <Link href="/fire-doors/en-tested" className="mt-2 font-bold text-flame no-underline hover:underline">
-              See the EN range →
+            <Link href="/fire-doors/fd30" className="mt-2 font-bold text-flame no-underline hover:underline">
+              See the FD30 range →
             </Link>
           </div>
         </div>

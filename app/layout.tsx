@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     template: "%s | certiFLAME",
   },
   description:
-    "Certified fire doors for South Africa: tested to SANS 1253 or EN 1634-1, supplied as complete labelled door-and-frame sets, every door traceable to its test report.",
+    "Certified fire doors for South Africa: tested to SANS 1253, or FD30 to BS 476-22 and BS EN 1634-1, supplied as complete labelled door-and-frame sets, every door traceable to its test report.",
   openGraph: {
     siteName: "certiFLAME by Panel & Pane Joinery",
     locale: "en_ZA",
