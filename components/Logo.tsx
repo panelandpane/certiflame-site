@@ -45,8 +45,14 @@ export function Wordmark({ className = "" }: { className?: string }) {
 
 export function Endorsement({ className = "" }: { className?: string }) {
   return (
-    <span className={`font-cinzel text-xs uppercase tracking-[0.2em] ${className}`}>
+    <span className={`inline-flex items-center gap-2 font-cinzel text-xs uppercase tracking-[0.2em] ${className}`}>
       by Panel &amp; Pane Joinery
+      {/* Panel & Pane emblem, drawn in the text colour via a CSS mask */}
+      <span
+        role="img"
+        aria-label="Panel & Pane Joinery logo"
+        className="inline-block size-[22px] shrink-0 bg-current [mask:url(/pp-emblem.png)_center/contain_no-repeat]"
+      />
     </span>
   );
 }

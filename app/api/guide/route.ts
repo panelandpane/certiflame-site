@@ -40,7 +40,7 @@ export async function POST(req: Request) {
 <p>Thanks for downloading <b>The fire door checklist</b>. Here’s your copy:</p>
 <p><a href="${pdf}" style="background:#D9381E;color:#fff;padding:12px 20px;border-radius:4px;text-decoration:none;font-weight:bold">Download the PDF</a></p>
 <p>If you have a door schedule you’d like priced against tested specifications, just reply to this email.</p>
-<p>certiFLAME by Panel &amp; Pane Joinery<br>${esc(site.phone)}</p></div>`,
+<p>certiFLAME by Panel &amp; Pane Joinery <img src="${site.url}/pp-emblem-ink.png" alt="Panel &amp; Pane Joinery logo" width="20" height="20" style="vertical-align:middle;border:0"><br>${esc(site.phone)}</p></div>`,
       }),
     ]);
     return Response.json({ ok: true, emailed: true });
