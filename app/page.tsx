@@ -56,6 +56,7 @@ export default function Home() {
             <div className="mt-3.5">
               <DoorLabel />
             </div>
+            <div className="mt-2 text-xs text-steel">Example label from a SANS 1253 Class A door.</div>
             <p className="mt-4 text-[15px] leading-normal text-ink-2">
               Enter the serial number on our website to see the rating, the test it’s covered by and the project the
               door was supplied to.

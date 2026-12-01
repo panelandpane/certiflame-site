@@ -43,15 +43,18 @@ export function DoorLabel() {
       </div>
       <div className="px-3.5 py-2.5 text-sm leading-7">
         <div>
-          <span className="text-steel">Rating</span> <b>[RATING]</b>
+          <span className="text-steel">Standard</span> <b>SANS 1253</b>
         </div>
         <div>
-          <span className="text-steel">Tested to</span> <b>[STANDARD]</b>
+          <span className="text-steel">Rating</span> <b>Class A, 60 min</b>
         </div>
         <div>
-          <span className="text-steel">Report</span> <b>[REPORT NO.]</b> · <span className="text-steel">Door</span>{" "}
-          <b>[SERIAL]</b>
+          <span className="text-steel">Tested by</span> <b>Ignis, Jan 2026</b>
         </div>
+        <div>
+          <span className="text-steel">Serial</span> <b className="tracking-[0.06em]">CF-000001</b>
+        </div>
+        <div className="text-xs leading-6 text-steel">Verify at certiflame.co.za/verify</div>
       </div>
     </div>
   );
